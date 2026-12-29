@@ -1,7 +1,7 @@
 import React from 'react'
 import students from '../data/students'
 
-function StudentTable({students}) {
+function StudentTable({students , onDeleteStudent}) {
   return (
     <table className='student-table'>
       <thead>
@@ -25,6 +25,12 @@ function StudentTable({students}) {
                 <td>{student.gender}</td>
                 <td>{student.email}</td>
                 <td>{student.department}</td>
+
+                <td>
+                  <button className='delete-btn' onClick={()=>onDeleteStudent(student.id)}>
+                    Delete
+                  </button>
+                </td>
             </tr>
         ))}
       </tbody>

@@ -202,3 +202,20 @@ body{
 .add-student button:hover {
   background-color: #1d4ed8;
 }
+
+/* Delete Button */
+.delete-btn {
+  background-color: #ef4444;
+  color: white;
+
+  padding: 8px 12px;
+
+  border: none;
+  border-radius: 5px;
+
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background-color: #dc2626;
+}
