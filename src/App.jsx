@@ -6,10 +6,21 @@ import Dashboard from './pages/Dashboard'
 import { Route, Routes, NavLink} from 'react-router-dom'
 import StudentList from './pages/StudentList'
 import AddStudent from './pages/AddStudent'
+import initialStudent from "./data/students"
 
 function App() {
-  const [count, setCount] = useState(0)
+  // Connect AddStudent to StudentList
+  const [students,setStudents] = useState(initialStudent);
 
+  function handleAddStudent(newStudent){
+    const studentWithId = {
+      ...newStudent,
+      id: students.length+1,
+    };
+
+    setStudents([...students,studentWithId]);
+  }
+// ===============
   return (
     <>
     <Navbar/>
@@ -20,12 +31,11 @@ function App() {
           {/* <Dashboard/> */}
           <Routes>
             <Route path='/' element={<Dashboard/>}/>
-            <Route path='/students' element={<StudentList/>}/>
-            <Route path='/students/add' element={<AddStudent/>}/>
+            <Route path='/students' element={<StudentList students={students}/>}/>
+            <Route path='/students/add' element={<AddStudent onAddStudent={handleAddStudent}/>}/>
           </Routes>
      </main>
     </div>
-    
     </>
   )
 }

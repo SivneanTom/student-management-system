@@ -1,8 +1,7 @@
 import React from 'react'
 import StudentTable from '../components/StudentTable'
-import students from '../data/students'
 
-function StudentList() {
+function StudentList({students}) {
   return (
     <div className='student-list'>
       <h3>Student lists</h3>
@@ -13,4 +12,4 @@ function StudentList() {
   )
 }
 
-export default StudentList
+export default StudentList;

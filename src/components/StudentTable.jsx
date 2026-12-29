@@ -1,7 +1,7 @@
 import React from 'react'
 import students from '../data/students'
 
-function StudentTable() {
+function StudentTable({students}) {
   return (
     <table className='student-table'>
       <thead>
