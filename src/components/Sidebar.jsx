@@ -15,7 +15,6 @@ function Sidebar() {
           <NavLink to="/" end> Dashboard </NavLink>
           <NavLink to="/students" end>Student List</NavLink>
           <NavLink to="/students/add" end>Add Student</NavLink>
-
         </li>
       </ul>
     </aside>

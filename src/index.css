@@ -12,7 +12,6 @@ body{
     height: 70px;
     background-color: #2563eb;
     color: white;
-
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -111,4 +110,43 @@ body{
 }
 .card h2{
     color: 2563eb;
+}
+
+
+/* Student List */
+.student-list h1 {
+  margin-bottom: 10px;
+}
+
+.student-list p {
+  margin-bottom: 20px;
+  color: #64748b;
+}
+
+/* Student Table */
+.student-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+/* Table Header */
+.student-table th {
+  background-color: #2563eb;
+  color: white;
+  padding: 15px;
+  text-align: left;
+}
+
+/* Table Data */
+.student-table td {
+  padding: 15px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+/* Hover */
+.student-table tbody tr:hover {
+  background-color: #f1f5f9;
 }

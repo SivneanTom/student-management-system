@@ -1,10 +1,14 @@
 import React from 'react'
+import StudentTable from '../components/StudentTable'
+import students from '../data/students'
 
 function StudentList() {
   return (
-    <div>
+    <div className='student-list'>
       <h3>Student lists</h3>
-      <p>Here we will display all students.</p>
+      <p>Manage all students here.</p>
+      {/* Connect StudentTable to StudentList */}
+      <StudentTable students={students}/>
     </div>
   )
 }
